@@ -1,0 +1,18 @@
+[
+  { 
+    "id": "D5F39E81", 
+    "term": "morning", 
+    "pronunciation": "/ˈmɔːr.nɪŋ/", 
+    "part_of_speech": "noun", 
+    "level": "A1", 
+    "definition": "the first half of the day, from the time when the sun rises or you wake up until the middle of the day" 
+  },
+  { 
+    "id": "A7B23C45", 
+    "term": "evening", 
+    "pronunciation": "/ˈiː.vənɪŋ/", 
+    "part_of_speech": "noun", 
+    "level": "A1", 
+    "definition": "the part of the day between the afternoon and the night" 
+  }
+]
